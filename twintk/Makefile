@@ -1,6 +1,6 @@
 PORTNAME=	twintk
-DISTVERSION=	0.9.4-34
-DISTVERSIONSUFFIX=	-g48bd41e
+DISTVERSION=	0.9.4-61
+DISTVERSIONSUFFIX=	-ga240916
 CATEGORIES=	wip devel
 
 MAINTAINER=	jwb@FreeBSD.org
@@ -11,11 +11,6 @@ LICENSE=	BSD2CLAUSE
 
 LIB_DEPENDS=	libxtend.so:wip/libxtend
 
-USE_GITHUB=	yes
-GH_ACCOUNT=	outpaddling
-
-WITH_DEBUG=	yes
-
 .include <bsd.port.options.mk>
 
 # DragonFly and NetBSD make don't handle source subdirectories
@@ -23,5 +18,10 @@ WITH_DEBUG=	yes
 .if ${OPSYS} == DragonFly
 USES+=		gmake
 .endif
+
+USE_GITHUB=	yes
+GH_ACCOUNT=	outpaddling
+
+WITH_DEBUG=	yes
 
 .include <bsd.port.mk>

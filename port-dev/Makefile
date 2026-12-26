@@ -1,6 +1,6 @@
 PORTNAME=	port-dev
-DISTVERSION=	0.3.0-82
-DISTVERSIONSUFFIX=	-g7222994
+DISTVERSION=	0.4.0-2
+DISTVERSIONSUFFIX=	-gd91e2ce
 CATEGORIES=	wip ports-mgmt
 
 MAINTAINER=	jwb@FreeBSD.org
@@ -15,12 +15,11 @@ USE_GITHUB=	yes
 
 GH_ACCOUNT=	outpaddling
 
+NO_ARCH=	yes
 NO_BUILD=	yes
 
 do-install:
 	${INSTALL_SCRIPT} ${WRKSRC}/Scripts/* ${STAGEDIR}${PREFIX}/sbin
-	${INSTALL_SCRIPT} ${WRKSRC}/Scripts/port-poudriere-test \
-		${STAGEDIR}${PREFIX}/sbin/port-poudriere-pkg
 	${INSTALL_MAN} ${WRKSRC}/Man/* ${STAGEDIR}${PREFIX}/share/man/man1/
 
 .include <bsd.port.mk>

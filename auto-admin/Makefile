@@ -1,6 +1,7 @@
 PORTNAME=	auto-admin
-DISTVERSION=	0.8.6-23
-DISTVERSIONSUFFIX=	-g9a7e0a3
+# Upgrade qmedia manager for auto-media-format UI change in 0.8.6.71
+DISTVERSION=	0.8.6-87
+DISTVERSIONSUFFIX=	-g9d941fb
 CATEGORIES=	wip sysutils
 
 MAINTAINER=	jwb@FreeBSD.org
